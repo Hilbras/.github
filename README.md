@@ -1,59 +1,98 @@
 <div align="center">
 
-# Nurovia
+<a href="https://github.com/Hilbras">
+  <img src="https://avatars.githubusercontent.com/u/299614306?v=4&s=120" alt="Hilbras" width="100" style="border-radius:20px">
+</a>
 
-**AI-native product company.** We design and own every system we ship.
+# Hilbras
 
-Three products in development across three different markets — anime, healthcare, content creation.
+**AI-native software company.** We build products where AI is the foundation, not the afterthought.
 
-[Website](https://nurovia.dev) · [Products](#what-we-build) · [Open source](#open-source) · [Contact](#contact)
+[GitHub Org](https://github.com/Hilbras) · [Open Source](#open-source) · [Products](#products) · [Contact](#contact)
+
+---
+
+[![Follow on GitHub](https://img.shields.io/github/followers/Hilbras?label=Follow&style=social)](https://github.com/Hilbras)
+[![Public repos](https://img.shields.io/badge/public_repos-2-blue)](https://github.com/Hilbras?tab=repositories)
 
 </div>
 
 ---
 
-## What we build
+## What We Do
 
-We don't do client work and we don't build hype. We ship products with a clear opinion about who they're for.
+We don't do client work. We don't build hype. We design and ship products with a clear opinion about who they're for.
 
-| Product | Domain | Status |
-|---|---|---|
-| 🎬 **Mika** | Anime tracking platform | 🛠 In development |
-| 🏥 **MediCore** | Hospital management system | 🛠 In development |
-| 🎥 **N-Studio** | AI content creation for YouTube | 🛠 In development |
+### Products
 
-Each one is built from the ground up with AI as a core layer, not retrofitted in.
+| Product | Domain | Status | Description |
+|---|---|---|---|
+| 🎬 **Mika** | Entertainment | 🛠 In Development | Intelligent anime tracking with AI-powered recommendations |
+| 🏥 **MediCore** | Healthcare | 🛠 In Development | Hospital management system with AI diagnostic support |
+| 🎥 **N-Studio** | Content Creation | 🛠 In Development | AI-powered YouTube content pipeline |
 
----
+### Open Source
 
-## How we build
+| Project | Description | Language | Status |
+|---|---|---|---|
+| [`@hilbras/sdk`](https://github.com/Hilbras/Hilbras-ai-sdk) | Provider-agnostic LLM client SDK | TypeScript | [![npm](https://img.shields.io/badge/npm-0.2.0-blue)](https://github.com/Hilbras/Hilbras-ai-sdk/releases/tag/v0.2.0) |
 
-- **Architecture first** — systems that stay understandable as they grow
-- **Modular** — products share infrastructure where it makes sense
-- **Quality > speed** — long-term maintainability matters more than launch dates
-- **Real problems only** — no tech demo gimmicks, no AI for AI's sake
-
-Our philosophy: software should integrate into how people already work. Make them faster, clearer, more in control — without adding friction.
+Our OSS isn't toy demos — it's real infrastructure built from solving problems in our own products.
 
 ---
 
-## Open source
+## How We Build
 
-We publish real OSS, not toy demos. Every library we release solves a problem we hit while building our own products.
+```
+┌─────────────────────────────────────────────────────────┐
+│                    Our Principles                        │
+├──────────────────┬──────────────────────────────────────┤
+│ 🏗️ Architecture  │ Systems that stay understandable     │
+│                  │ as they grow                         │
+├──────────────────┼──────────────────────────────────────┤
+│ 🧩 Modular       │ Products share infrastructure        │
+│                  │ where it makes sense                 │
+├──────────────────┼──────────────────────────────────────┤
+│ ⚡ Quality > Speed│ Long-term maintainability matters    │
+│                  │ more than launch dates               │
+├──────────────────┼──────────────────────────────────────┤
+│ 🎯 Real Problems │ No tech demo gimmicks, no AI for     │
+│                  │ AI's sake                            │
+└──────────────────┴──────────────────────────────────────┘
+```
 
-Flagship projects coming soon. Watch this space.
+**Philosophy:** Software should integrate into how people already work. Make them faster, clearer, more in control — without adding friction.
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Languages | TypeScript, Python |
+| Runtime | Node.js, Bun |
+| AI/ML | OpenAI, Anthropic, Google Gemini, local models |
+| Infrastructure | Docker, Cloudflare |
+| Databases | PostgreSQL, Redis |
+| Build | Vite, Turborepo |
 
 ---
 
 ## Contact
 
-- 🐛 Found a bug or have an idea? → Open an issue on the relevant repo
-- 🤝 Partnerships / press → `hello@your-domain.com`
-- 🐦 Building in public → `@nurovia_dev` on X
+| | |
+|---|---|
+| 🐛 **Bug reports** | [Open an issue](https://github.com/Hilbras/.github/issues/new?template=bug_report.yml) |
+| 💡 **Feature ideas** | [Request a feature](https://github.com/Hilbras/.github/issues/new?template=feature_request.yml) |
+| 🤝 **Partnerships** | Open a [Discussion](https://github.com/Hilbras/.github/discussions) |
+| 🔒 **Security** | See [SECURITY.md](./SECURITY.md) |
+| 🐦 **Build in public** | `@hilbras_ai` on X |
 
 ---
 
 <div align="center">
+
+**[Explore our repos →](https://github.com/orgs/Hilbras/repositories)**
 
 *Building for the next decade, not the next trend.*
 

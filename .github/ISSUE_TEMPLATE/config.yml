@@ -1,19 +1,8 @@
----
-name: Question
-about: Ask the maintainers anything
-title: "[QUESTION] "
-labels: question
-assignees: ''
----
-
-## ❓ Question
-
-What would you like to know?
-
-## 🔍 What I've tried
-
-Links / docs / searches you've already done.
-
-## 💡 Why I'm asking
-
-Context — what you're trying to do.
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/Hilbras/.github/discussions
+    about: Ask questions, share ideas, or start a conversation
+  - name: 📖 Documentation
+    url: https://github.com/Hilbras/Hilbras-ai-sdk/tree/main/docs
+    about: Read the SDK docs before opening an issue

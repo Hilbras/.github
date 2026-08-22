@@ -29,7 +29,8 @@ Examples of unacceptable behavior:
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by contacting the team at **`hello@*(your-domain)*`**.
+reported by opening a [Discussion](https://github.com/Hilbras/.github/discussions)
+or contacting the maintainers directly.
 All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution

@@ -1,4 +1,4 @@
-# Contributing to Nurovia
+# Contributing to Hilbras
 
 Thanks for your interest in contributing! 🎉
 We're a small team, so every PR, issue, or doc fix genuinely helps.
@@ -23,26 +23,27 @@ We're a small team, so every PR, issue, or doc fix genuinely helps.
 We use [Conventional Commits](https://www.conventionalcommits.org/):
 
 ```
-feat: add anime search to Mika
-fix(medicore): resolve patient record sync bug
-docs: update README with new install steps
+feat: add streaming support to SDK
+fix(sdk): resolve circuit breaker not resetting after recovery
+docs: update API reference for v0.2.0
 chore: bump dependencies
 ```
 
 ## 🧪 Local setup
 
-*(Per-repo — replace this section in each project)*
+Each repo has its own README with setup instructions. General pattern:
 
 ```bash
-git clone https://github.com/nurovia-dev/<repo-name>.git
+git clone https://github.com/Hilbras/<repo-name>.git
 cd <repo-name>
-# see README for install/run steps
+npm install    # or bun install
+npm test       # run tests
 ```
 
 ## 🤝 Reporting issues
 
-Use the [bug report template](./.github/ISSUE_TEMPLATE/bug_report.md) or [feature request template](./.github/ISSUE_TEMPLATE/feature_request.md).
+Use the [bug report template](https://github.com/Hilbras/.github/issues/new?template=bug_report.yml) or [feature request template](https://github.com/Hilbras/.github/issues/new?template=feature_request.yml).
 
 ## ❓ Questions?
 
-Open a discussion on the repo or reach out: `hello@*(your-domain)*`
+Open a [Discussion](https://github.com/Hilbras/.github/discussions) on the relevant repo.
